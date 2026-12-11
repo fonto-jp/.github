@@ -33,3 +33,5 @@ Free plan to start. Designed and built by [Fabio Caccamo](https://github.com/fab
 - 💰 [Pricing](https://fonto.jp/pricing/)
 - ❓ [FAQ](https://fonto.jp/faq/)
 - ✉️ [Email](mailto:hello@fonto.jp)
+- 💬 [Discord](https://discord.gg/9vEWeah5DW)
+- 📷 [Instagram](https://www.instagram.com/fonto.jp/)
