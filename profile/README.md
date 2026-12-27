@@ -12,13 +12,6 @@ Your font families in one private, versioned catalog, managed from the browser. 
 
 - 🔌 [API documentation](https://fonto.jp/api/documentation/)
 
-### Fonts
-
-A public catalog of the families published by their foundries and designers. Each family gets its own page, drawn in its fonts and served protected, with a Buy or Download button that opens your site. Free on every plan, after a quick review of your request.
-
-- 🔤 [Fonts](https://fonto.jp/fonts/)
-- 🪪 [Become a publisher](https://fonto.jp/faq/#/become-a-publisher/)
-
 ### Components
 
 Type testers, waterfalls, glyph grids, OpenType features and variable font axes. Set them up visually on fonto.jp, then paste one line of HTML into your site, on Shopify, Webflow, WordPress or custom code.
@@ -31,6 +24,13 @@ Type testers, waterfalls, glyph grids, OpenType features and variable font axes.
 Your fonts load as encoded files with coded names, through links that expire, and only on your licensed domains. A file saved from the page is not a valid font.
 
 - 🛡️ [How it works](https://fonto.jp/components/font-protection/)
+
+### Fonts
+
+A public catalog of the families published by their foundries and designers. Each family gets its own page, drawn in its fonts and served protected, with a Buy or Download button that opens your site. Free on every plan, after a quick review of your request.
+
+- 🔤 [Fonts](https://fonto.jp/fonts/)
+- 🪪 [Become a publisher](https://fonto.jp/faq/#/become-a-publisher/)
 
 ---
 
